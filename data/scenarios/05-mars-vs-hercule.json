@@ -1,0 +1,140 @@
+{
+  "id": 5,
+  "name": "Mars vs. Hercule",
+  "wind_from": "N",
+  "wind_speed": 3,
+  "wind_change": 5,
+  "vessels": 2,
+  "ships": [
+    {
+      "name": "Mars",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 30,
+      "y": 13,
+      "heading": "NE",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 21,
+        "max_hull": 21,
+        "total_guns": 74,
+        "crew": [
+          10,
+          8,
+          8
+        ],
+        "guns": [
+          18,
+          18
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Hercule",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "0",
+      "x": 41,
+      "y": 3,
+      "heading": "NE",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 21,
+        "max_hull": 21,
+        "total_guns": 74,
+        "crew": [
+          10,
+          10,
+          8
+        ],
+        "guns": [
+          20,
+          20
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    }
+  ]
+}

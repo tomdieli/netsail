@@ -1,0 +1,19 @@
+{
+  "name": "Invalid scenario",
+  "wind_from": "S",
+  "wind_speed": 3,
+  "ships": [
+    {
+      "name": "Broken",
+      "country": "Test",
+      "condition": "Sound",
+      "bow_symbol": "x",
+      "stern_symbol": "0",
+      "x": 5,
+      "y": 5,
+      "heading": "SSE",
+      "movement": {},
+      "fire": {}
+    }
+  ]
+}

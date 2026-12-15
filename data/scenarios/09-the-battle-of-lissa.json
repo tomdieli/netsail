@@ -1,0 +1,660 @@
+{
+  "id": 9,
+  "name": "The Battle of Lissa",
+  "wind_from": "N",
+  "wind_speed": 3,
+  "wind_change": 6,
+  "vessels": 10,
+  "ships": [
+    {
+      "name": "Amphion",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 50,
+      "y": 8,
+      "heading": "SE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 11,
+        "max_hull": 11,
+        "total_guns": 32,
+        "crew": [
+          4,
+          4,
+          2
+        ],
+        "guns": [
+          4,
+          4
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Active",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "1",
+      "x": 48,
+      "y": 6,
+      "heading": "SE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 38,
+        "crew": [
+          4,
+          4,
+          4
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Volage",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "2",
+      "x": 46,
+      "y": 4,
+      "heading": "SE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 6,
+        "max_hull": 6,
+        "total_guns": 22,
+        "crew": [
+          2,
+          2,
+          2
+        ],
+        "guns": [
+          0,
+          0
+        ],
+        "carronades": [
+          8,
+          8
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "name": "Cerberus",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "3",
+      "x": 44,
+      "y": 2,
+      "heading": "SE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 11,
+        "max_hull": 11,
+        "total_guns": 32,
+        "crew": [
+          4,
+          4,
+          2
+        ],
+        "guns": [
+          4,
+          4
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Favorite",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "0",
+      "x": 34,
+      "y": 9,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 40,
+        "crew": [
+          6,
+          6,
+          4
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Flore",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "1",
+      "x": 39,
+      "y": 13,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 15,
+        "max_hull": 15,
+        "total_guns": 40,
+        "crew": [
+          8,
+          6,
+          6
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Danae",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "2",
+      "x": 37,
+      "y": 15,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 15,
+        "max_hull": 15,
+        "total_guns": 40,
+        "crew": [
+          4,
+          4,
+          4
+        ],
+        "guns": [
+          8,
+          8
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Bellona",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "3",
+      "x": 35,
+      "y": 17,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 11,
+        "max_hull": 11,
+        "total_guns": 32,
+        "crew": [
+          4,
+          4,
+          4
+        ],
+        "guns": [
+          4,
+          4
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Corona",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "4",
+      "x": 31,
+      "y": 12,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 40,
+        "crew": [
+          6,
+          6,
+          4
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Carolina",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "5",
+      "x": 28,
+      "y": 15,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 8,
+        "max_hull": 8,
+        "total_guns": 32,
+        "crew": [
+          4,
+          4,
+          1
+        ],
+        "guns": [
+          2,
+          2
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  ]
+}

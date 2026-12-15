@@ -1,0 +1,140 @@
+{
+  "id": 13,
+  "name": "Chesapeake vs. Shannon",
+  "wind_from": "N",
+  "wind_speed": 3,
+  "wind_change": 5,
+  "vessels": 2,
+  "ships": [
+    {
+      "name": "Chesapeake",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "0",
+      "x": 40,
+      "y": 13,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 38,
+        "crew": [
+          6,
+          6,
+          4
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Shannon",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 42,
+      "y": 1,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 38,
+        "crew": [
+          6,
+          4,
+          4
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    }
+  ]
+}

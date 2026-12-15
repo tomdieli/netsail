@@ -1,0 +1,140 @@
+{
+  "id": 1,
+  "name": "The Battle of Flamborough Head",
+  "wind_from": "N",
+  "wind_speed": 3,
+  "wind_change": 6,
+  "vessels": 2,
+  "ships": [
+    {
+      "name": "Bonhomme Rich",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "0",
+      "x": 40,
+      "y": 13,
+      "heading": "NE",
+      "movement": {
+        "source_class": 4,
+        "ship_class": 4,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 7,
+        "max_hull": 7,
+        "total_guns": 42,
+        "crew": [
+          2,
+          2,
+          2
+        ],
+        "guns": [
+          2,
+          2
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          -1
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Serapis",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 42,
+      "y": 2,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 7,
+        "max_hull": 7,
+        "total_guns": 44,
+        "crew": [
+          2,
+          2,
+          2
+        ],
+        "guns": [
+          3,
+          3
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "id": 18,
+  "name": "Algeciras",
+  "wind_from": "NE",
+  "wind_speed": 2,
+  "wind_change": 3,
+  "vessels": 10,
+  "ships": [
+    {
+      "name": "Caesar",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 70,
+      "y": 7,
+      "heading": "SW",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 24,
+        "max_hull": 24,
+        "total_guns": 80,
+        "crew": [
+          10,
+          8,
+          8
+        ],
+        "guns": [
+          20,
+          20
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          8,
+          8,
+          8,
+          -1
+        ],
+        "max_rigging": [
+          8,
+          8,
+          8,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Pompee",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "1",
+      "x": 72,
+      "y": 5,
+      "heading": "SW",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 21,
+        "max_hull": 21,
+        "total_guns": 74,
+        "crew": [
+          8,
+          8,
+          6
+        ],
+        "guns": [
+          16,
+          16
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Spencer",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "2",
+      "x": 74,
+      "y": 3,
+      "heading": "SW",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 20,
+        "max_hull": 20,
+        "total_guns": 74,
+        "crew": [
+          8,
+          8,
+          8
+        ],
+        "guns": [
+          16,
+          16
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Hannibal",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "3",
+      "x": 76,
+      "y": 1,
+      "heading": "SW",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 23,
+        "max_hull": 23,
+        "total_guns": 98,
+        "crew": [
+          10,
+          10,
+          10
+        ],
+        "guns": [
+          18,
+          18
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          8,
+          8,
+          8,
+          -1
+        ],
+        "max_rigging": [
+          8,
+          8,
+          8,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Real-Carlos",
+      "country": "Spanish",
+      "condition": "Sound",
+      "bow_symbol": "s",
+      "stern_symbol": "0",
+      "x": 20,
+      "y": 9,
+      "heading": "E",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 27,
+        "max_hull": 27,
+        "total_guns": 112,
+        "crew": [
+          12,
+          12,
+          12
+        ],
+        "guns": [
+          24,
+          24
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          9,
+          9,
+          9,
+          -1
+        ],
+        "max_rigging": [
+          9,
+          9,
+          9,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "San Fernando",
+      "country": "Spanish",
+      "condition": "Sound",
+      "bow_symbol": "s",
+      "stern_symbol": "1",
+      "x": 16,
+      "y": 11,
+      "heading": "E",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 24,
+        "max_hull": 24,
+        "total_guns": 96,
+        "crew": [
+          12,
+          12,
+          10
+        ],
+        "guns": [
+          20,
+          20
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          8,
+          8,
+          8,
+          -1
+        ],
+        "max_rigging": [
+          8,
+          8,
+          8,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Argonauta",
+      "country": "Spanish",
+      "condition": "Sound",
+      "bow_symbol": "s",
+      "stern_symbol": "2",
+      "x": 14,
+      "y": 10,
+      "heading": "SE",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 23,
+        "max_hull": 23,
+        "total_guns": 80,
+        "crew": [
+          10,
+          10,
+          8
+        ],
+        "guns": [
+          20,
+          20
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "San Augustine",
+      "country": "Spanish",
+      "condition": "Sound",
+      "bow_symbol": "s",
+      "stern_symbol": "3",
+      "x": 22,
+      "y": 6,
+      "heading": "SE",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 21,
+        "max_hull": 21,
+        "total_guns": 74,
+        "crew": [
+          10,
+          8,
+          8
+        ],
+        "guns": [
+          16,
+          16
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Indomptable",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "0",
+      "x": 23,
+      "y": 7,
+      "heading": "S",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 24,
+        "max_hull": 24,
+        "total_guns": 80,
+        "crew": [
+          12,
+          12,
+          10
+        ],
+        "guns": [
+          22,
+          22
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Desaix",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "1",
+      "x": 27,
+      "y": 7,
+      "heading": "W",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 21,
+        "max_hull": 21,
+        "total_guns": 74,
+        "crew": [
+          10,
+          10,
+          8
+        ],
+        "guns": [
+          20,
+          20
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    }
+  ]
+}

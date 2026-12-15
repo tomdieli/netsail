@@ -1,0 +1,335 @@
+{
+  "id": 24,
+  "name": "Hornblower and the battle of Rosas bay",
+  "wind_from": "W",
+  "wind_speed": 3,
+  "wind_change": 6,
+  "vessels": 5,
+  "ships": [
+    {
+      "name": "Sutherland",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 30,
+      "y": 13,
+      "heading": "NE",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 20,
+        "max_hull": 20,
+        "total_guns": 74,
+        "crew": [
+          8,
+          8,
+          8
+        ],
+        "guns": [
+          16,
+          16
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Turenne",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "0",
+      "x": 35,
+      "y": 9,
+      "heading": "SW",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 23,
+        "max_hull": 23,
+        "total_guns": 80,
+        "crew": [
+          12,
+          12,
+          10
+        ],
+        "guns": [
+          22,
+          22
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Nightmare",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "1",
+      "x": 37,
+      "y": 7,
+      "heading": "SW",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 21,
+        "max_hull": 21,
+        "total_guns": 74,
+        "crew": [
+          10,
+          10,
+          8
+        ],
+        "guns": [
+          20,
+          20
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Paris",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "2",
+      "x": 45,
+      "y": 3,
+      "heading": "SE",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 27,
+        "max_hull": 27,
+        "total_guns": 112,
+        "crew": [
+          12,
+          12,
+          12
+        ],
+        "guns": [
+          24,
+          24
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          9,
+          9,
+          9,
+          -1
+        ],
+        "max_rigging": [
+          9,
+          9,
+          9,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Napoleon",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "3",
+      "x": 40,
+      "y": 1,
+      "heading": "SW",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 21,
+        "max_hull": 21,
+        "total_guns": 74,
+        "crew": [
+          10,
+          8,
+          8
+        ],
+        "guns": [
+          16,
+          16
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "max_rigging": [
+          7,
+          7,
+          7,
+          -1
+        ]
+      }
+    }
+  ]
+}

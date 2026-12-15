@@ -1,0 +1,140 @@
+{
+  "id": 15,
+  "name": "Wasp vs. Reindeer",
+  "wind_from": "N",
+  "wind_speed": 1,
+  "wind_change": 5,
+  "vessels": 2,
+  "ships": [
+    {
+      "name": "Wasp",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "0",
+      "x": 41,
+      "y": 3,
+      "heading": "NE",
+      "movement": {
+        "source_class": 5,
+        "ship_class": 5,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 6,
+        "max_hull": 6,
+        "total_guns": 20,
+        "crew": [
+          4,
+          2,
+          2
+        ],
+        "guns": [
+          0,
+          0
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "name": "Reindeer",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 48,
+      "y": 10,
+      "heading": "NE",
+      "movement": {
+        "source_class": 5,
+        "ship_class": 5,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 5,
+        "max_hull": 5,
+        "total_guns": 18,
+        "crew": [
+          2,
+          2,
+          2
+        ],
+        "guns": [
+          0,
+          0
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  ]
+}

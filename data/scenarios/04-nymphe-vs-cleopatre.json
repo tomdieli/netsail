@@ -1,0 +1,140 @@
+{
+  "id": 4,
+  "name": "Nymphe vs. Cleopatre",
+  "wind_from": "N",
+  "wind_speed": 3,
+  "wind_change": 4,
+  "vessels": 2,
+  "ships": [
+    {
+      "name": "Nymphe",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 30,
+      "y": 13,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 11,
+        "max_hull": 11,
+        "total_guns": 36,
+        "crew": [
+          4,
+          4,
+          2
+        ],
+        "guns": [
+          4,
+          4
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Cleopatre",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "0",
+      "x": 41,
+      "y": 3,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 11,
+        "max_hull": 11,
+        "total_guns": 36,
+        "crew": [
+          4,
+          4,
+          4
+        ],
+        "guns": [
+          4,
+          4
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    }
+  ]
+}

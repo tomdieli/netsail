@@ -1,0 +1,140 @@
+{
+  "id": 12,
+  "name": "Constitution vs. Java",
+  "wind_from": "N",
+  "wind_speed": 3,
+  "wind_change": 6,
+  "vessels": 2,
+  "ships": [
+    {
+      "name": "Constitution",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "0",
+      "x": 40,
+      "y": 1,
+      "heading": "NE",
+      "movement": {
+        "source_class": 4,
+        "ship_class": 4,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 18,
+        "max_hull": 18,
+        "total_guns": 44,
+        "crew": [
+          6,
+          6,
+          6
+        ],
+        "guns": [
+          8,
+          8
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "max_rigging": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "name": "Java",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 40,
+      "y": 11,
+      "heading": "NE",
+      "movement": {
+        "source_class": 4,
+        "ship_class": 4,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 38,
+        "crew": [
+          6,
+          6,
+          6
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    }
+  ]
+}

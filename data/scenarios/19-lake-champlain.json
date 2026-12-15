@@ -1,0 +1,465 @@
+{
+  "id": 19,
+  "name": "Lake Champlain",
+  "wind_from": "S",
+  "wind_speed": 3,
+  "wind_change": 6,
+  "vessels": 7,
+  "ships": [
+    {
+      "name": "Saratoga",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "0",
+      "x": 10,
+      "y": 8,
+      "heading": "N",
+      "movement": {
+        "source_class": 5,
+        "ship_class": 5,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 6,
+        "max_hull": 6,
+        "total_guns": 26,
+        "crew": [
+          4,
+          2,
+          2
+        ],
+        "guns": [
+          2,
+          2
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "name": "Eagle",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "1",
+      "x": 13,
+      "y": 9,
+      "heading": "NE",
+      "movement": {
+        "source_class": 5,
+        "ship_class": 5,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 6,
+        "max_hull": 6,
+        "total_guns": 20,
+        "crew": [
+          4,
+          2,
+          2
+        ],
+        "guns": [
+          0,
+          0
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "name": "Ticonderoga",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "2",
+      "x": 17,
+      "y": 12,
+      "heading": "E",
+      "movement": {
+        "source_class": 5,
+        "ship_class": 5,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 5,
+        "max_hull": 5,
+        "total_guns": 17,
+        "crew": [
+          2,
+          2,
+          2
+        ],
+        "guns": [
+          0,
+          0
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "name": "Preble",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "3",
+      "x": 20,
+      "y": 14,
+      "heading": "NE",
+      "movement": {
+        "source_class": 0,
+        "ship_class": 1,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 3,
+        "max_hull": 3,
+        "total_guns": 7,
+        "crew": [
+          0,
+          2,
+          2
+        ],
+        "guns": [
+          0,
+          0
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "max_rigging": [
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "name": "Confiance",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 70,
+      "y": 4,
+      "heading": "SW",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 12,
+        "max_hull": 12,
+        "total_guns": 37,
+        "crew": [
+          4,
+          4,
+          2
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Linnet",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "1",
+      "x": 68,
+      "y": 7,
+      "heading": "SW",
+      "movement": {
+        "source_class": 5,
+        "ship_class": 5,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 5,
+        "max_hull": 5,
+        "total_guns": 16,
+        "crew": [
+          2,
+          2,
+          2
+        ],
+        "guns": [
+          0,
+          0
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "name": "Chubb",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "2",
+      "x": 65,
+      "y": 10,
+      "heading": "SW",
+      "movement": {
+        "source_class": 0,
+        "ship_class": 1,
+        "battle_speed": 4,
+        "full_speed": 7,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 3,
+        "max_hull": 3,
+        "total_guns": 11,
+        "crew": [
+          2,
+          2,
+          2
+        ],
+        "guns": [
+          0,
+          0
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "max_rigging": [
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    }
+  ]
+}

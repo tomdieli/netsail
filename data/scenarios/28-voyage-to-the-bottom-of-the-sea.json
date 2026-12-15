@@ -1,0 +1,270 @@
+{
+  "id": 28,
+  "name": "Voyage to the Bottom of the Sea",
+  "wind_from": "SE",
+  "wind_speed": 3,
+  "wind_change": 6,
+  "vessels": 4,
+  "ships": [
+    {
+      "name": "Seaview",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "0",
+      "x": 3,
+      "y": 6,
+      "heading": "E",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 27,
+        "max_hull": 27,
+        "total_guns": 120,
+        "crew": [
+          16,
+          14,
+          14
+        ],
+        "guns": [
+          28,
+          28
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          9,
+          9,
+          9,
+          -1
+        ],
+        "max_rigging": [
+          9,
+          9,
+          9,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Flying Sub",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "1",
+      "x": 3,
+      "y": 8,
+      "heading": "E",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 15,
+        "max_hull": 15,
+        "total_guns": 40,
+        "crew": [
+          4,
+          4,
+          4
+        ],
+        "guns": [
+          8,
+          8
+        ],
+        "carronades": [
+          6,
+          6
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Mermaid",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 5,
+      "y": 2,
+      "heading": "S",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 1,
+        "hull": 30,
+        "max_hull": 30,
+        "total_guns": 136,
+        "crew": [
+          8,
+          14,
+          14
+        ],
+        "guns": [
+          28,
+          28
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          9,
+          9,
+          9,
+          -1
+        ],
+        "max_rigging": [
+          9,
+          9,
+          9,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "Giant Squid",
+      "country": "Spanish",
+      "condition": "Sound",
+      "bow_symbol": "s",
+      "stern_symbol": "0",
+      "x": 30,
+      "y": 10,
+      "heading": "NW",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 27,
+        "max_hull": 27,
+        "total_guns": 112,
+        "crew": [
+          12,
+          12,
+          12
+        ],
+        "guns": [
+          24,
+          24
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          9,
+          9,
+          9,
+          -1
+        ],
+        "max_rigging": [
+          9,
+          9,
+          9,
+          -1
+        ]
+      }
+    }
+  ]
+}

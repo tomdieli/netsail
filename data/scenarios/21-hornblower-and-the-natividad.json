@@ -1,0 +1,140 @@
+{
+  "id": 21,
+  "name": "Hornblower and the Natividad",
+  "wind_from": "W",
+  "wind_speed": 5,
+  "wind_change": 5,
+  "vessels": 2,
+  "ships": [
+    {
+      "name": "Lydia",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 40,
+      "y": 12,
+      "heading": "NE",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 9,
+        "max_hull": 9,
+        "total_guns": 36,
+        "crew": [
+          4,
+          4,
+          2
+        ],
+        "guns": [
+          4,
+          4
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Natividad",
+      "country": "Spanish",
+      "condition": "Sound",
+      "bow_symbol": "s",
+      "stern_symbol": "0",
+      "x": 40,
+      "y": 2,
+      "heading": "SE",
+      "movement": {
+        "source_class": 2,
+        "ship_class": 2,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 2,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 2,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 50,
+        "crew": [
+          6,
+          6,
+          6
+        ],
+        "guns": [
+          8,
+          8
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          6,
+          6,
+          6,
+          -1
+        ],
+        "max_rigging": [
+          6,
+          6,
+          6,
+          -1
+        ]
+      }
+    }
+  ]
+}

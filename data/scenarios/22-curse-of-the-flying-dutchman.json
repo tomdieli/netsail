@@ -1,0 +1,140 @@
+{
+  "id": 22,
+  "name": "Curse of the Flying Dutchman",
+  "wind_from": "N",
+  "wind_speed": 3,
+  "wind_change": 6,
+  "vessels": 2,
+  "ships": [
+    {
+      "name": "Piece of Cake",
+      "country": "Spanish",
+      "condition": "Sound",
+      "bow_symbol": "s",
+      "stern_symbol": "0",
+      "x": 40,
+      "y": 7,
+      "heading": "NE",
+      "movement": {
+        "source_class": 4,
+        "ship_class": 4,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 6,
+        "max_hull": 6,
+        "total_guns": 24,
+        "crew": [
+          4,
+          4,
+          4
+        ],
+        "guns": [
+          2,
+          2
+        ],
+        "carronades": [
+          0,
+          0
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_rigging": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "name": "Flying Dutchy",
+      "country": "French",
+      "condition": "Sound",
+      "bow_symbol": "f",
+      "stern_symbol": "0",
+      "x": 41,
+      "y": 7,
+      "heading": "N",
+      "movement": {
+        "source_class": 1,
+        "ship_class": 1,
+        "battle_speed": 3,
+        "full_speed": 5,
+        "turning_ability": 1,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 5,
+        "hull": 27,
+        "max_hull": 27,
+        "total_guns": 120,
+        "crew": [
+          16,
+          14,
+          14
+        ],
+        "guns": [
+          28,
+          28
+        ],
+        "carronades": [
+          2,
+          2
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          9,
+          9,
+          9,
+          -1
+        ],
+        "max_rigging": [
+          9,
+          9,
+          9,
+          -1
+        ]
+      }
+    }
+  ]
+}

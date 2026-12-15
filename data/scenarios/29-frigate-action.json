@@ -1,0 +1,205 @@
+{
+  "id": 29,
+  "name": "Frigate Action",
+  "wind_from": "W",
+  "wind_speed": 3,
+  "wind_change": 6,
+  "vessels": 3,
+  "ships": [
+    {
+      "name": "Killdeer",
+      "country": "American",
+      "condition": "Sound",
+      "bow_symbol": "a",
+      "stern_symbol": "0",
+      "x": 20,
+      "y": 7,
+      "heading": "NW",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 15,
+        "max_hull": 15,
+        "total_guns": 40,
+        "crew": [
+          8,
+          6,
+          6
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Sandpiper",
+      "country": "British",
+      "condition": "Sound",
+      "bow_symbol": "b",
+      "stern_symbol": "0",
+      "x": 40,
+      "y": 5,
+      "heading": "NW",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 3,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 40,
+        "crew": [
+          6,
+          6,
+          4
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Curlew",
+      "country": "Spanish",
+      "condition": "Sound",
+      "bow_symbol": "s",
+      "stern_symbol": "0",
+      "x": 60,
+      "y": 10,
+      "heading": "NW",
+      "movement": {
+        "source_class": 3,
+        "ship_class": 3,
+        "battle_speed": 4,
+        "full_speed": 6,
+        "turning_ability": 3,
+        "rigging_gone": 0,
+        "drift": 0,
+        "full_sails": false,
+        "crew_can_move": true,
+        "snagged": false
+      },
+      "fire": {
+        "quality": 4,
+        "hull": 14,
+        "max_hull": 14,
+        "total_guns": 38,
+        "crew": [
+          4,
+          4,
+          4
+        ],
+        "guns": [
+          6,
+          6
+        ],
+        "carronades": [
+          4,
+          4
+        ],
+        "load": [
+          "round",
+          "round"
+        ],
+        "initial_load": [
+          1,
+          1
+        ],
+        "loaded": [
+          true,
+          true
+        ],
+        "rigging": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "max_rigging": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    }
+  ]
+}
